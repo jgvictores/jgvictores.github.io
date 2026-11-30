@@ -8,6 +8,7 @@ url: "https://jgvictores.com"
 baseurl: ""
 plugins:
   - jekyll-sitemap
+  - jekyll-seo-tag
 
 # SEO
 twitter: jgvictores
