@@ -1,15 +1,31 @@
 theme: jekyll-theme-slate
 
-title: Juan G Victores
-tagline: jgvictores
-name: jgvictores
-
+title: Juan G. Victores
+description: Curriculum Vitae and publications of Juan G. Victores
 url: "https://jgvictores.com"
 baseurl: ""
+
+author: Juan G. Victores
+
+twitter:
+  username: jgvictores
+  card: summary
+
+social:
+  name: Juan G. Victores
+  links:
+    - https://scholar.google.com/citations?user=qawKnNkAAAAJ
+    - https://linkedin.com/in/jgvictores
+    - https://orcid.org/0000-0002-3080-3467
+    - https://www.webofscience.com/wos/author/record/262396
+    - https://www.scopus.com/authid/detail.uri?authorId=36716896800
+    - https://www.researchgate.net/profile/Juan_Victores
+    - https://github.com/jgvictores
+    - https://sourceforge.net/u/jgvictores/profile
+    - https://x.com/jgvictores
+    - https://www.youtube.com/@jgvictores
+    - https://www.slideshare.net/JuanGVictores
+
 plugins:
   - jekyll-sitemap
   - jekyll-seo-tag
-
-# SEO
-twitter: jgvictores
-username: jgvictores
