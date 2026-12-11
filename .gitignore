@@ -18,6 +18,7 @@ cv/JuanGVictoresCV.pdf
 *.lg
 *.tmp
 *.xref
+*.toc
 
 # Swap
 [._]*.s[a-v][a-z]

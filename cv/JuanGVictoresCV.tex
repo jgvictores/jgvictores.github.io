@@ -3,11 +3,27 @@
 % tildes
 \usepackage[utf8]{inputenc}
 
+% table of contents (load before hyperref)
+\usepackage{tocloft}
+\renewcommand{\contentsname}{}                        % omit "Contents" heading in make4ht HTML
+\makeatletter
+\renewcommand{\@cftmaketoctitle}{}                    % omit title & vertical gap in PDF
+\makeatother
+\renewcommand{\cftsecfont}{\normalfont}               % regular weight instead of bold
+\renewcommand{\cftsecpagefont}{\normalfont}
+\renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}} % dotted leaders for sections
+\renewcommand{\cftsecaftersnum}{.}                    % "1." instead of "1"
+\setlength{\cftsecnumwidth}{2em}                      % room for two-digit numbers ("12.")
+\setlength{\cftbeforesecskip}{3pt}                    % compact spacing for a CV
+% Uncomment the next line for unnumbered headings & ToC entries:
+\setcounter{secnumdepth}{0}
+
 % hyperref
 \usepackage{hyperref}
 \def\name{Juan G. Victores}
 \hypersetup{
   colorlinks = true,
+  linkcolor = black,
   urlcolor = black,
   pdfauthor = {\name},
   pdfkeywords = { robot, researcher, teacher },
@@ -15,6 +31,9 @@
   pdfsubject = {Curriculum Vitae},
   pdfpagemode = UseNone
 }
+
+% safe dynamic counters inside \section (plain text in body/ToC/HTML, clean in PDF bookmarks)
+\newcommand{\cnt}[1]{\texorpdfstring{\protect\ref*{#1}}{\protect\getrefnumber{#1}}}
 
 % geometry
 \usepackage{geometry}
@@ -47,11 +66,13 @@
 %\centerline{\huge \bf \name}
 \vspace{0.2in}
 
+\tableofcontents
+
 % bib
 \nobibliography{victores, victoresDirected}
 \bibliographystyle{unsrtnat}
 
-\section*{Journal Articles (\ref*{cnt:journals})}
+\section{Journal Articles (\cnt{cnt:journals})}
 \begin{enumerate}
   \item \bibentry{calzada-garcia2025inverse} [robot] [kinematics] (Q1)
   \item \bibentry{yepez-figueroa2025design} [robot] [design] (Q1)
@@ -85,13 +106,13 @@
   \item \label{cnt:journals} \bibentry{victores2011robot} [robot] [construction] (Q1)
 \end{enumerate}
 
-\section*{Patents (\ref*{cnt:patents})}
+\section{Patents (\cnt{cnt:patents})}
 \begin{enumerate}
   \item \bibentry{jardon2014sistema} [robot] [construction]
   \item \label{cnt:patents} \bibentry{victores2011tool} [robot] [construction]
 \end{enumerate}
 
-\section*{Book Chapters (\ref*{cnt:chapters})}
+\section{Book Chapters (\cnt{cnt:chapters})}
 \begin{enumerate}
   \item \bibentry{victores2023tunnel} [robot] [construction]
   \item \bibentry{fernandezfernandez2016new} [robot] [xgnitive: cgda]
@@ -104,7 +125,7 @@
   \item \label{cnt:chapters} \bibentry{balaguer2010robotic} [robot] [construction]
 \end{enumerate}
 
-\section*{Conference Proceedings (\ref*{cnt:conferences})}
+\section{Conference Proceedings (\cnt{cnt:conferences})}
 \begin{enumerate}
   \item \bibentry{naranjo-campos2026temporal} [robot] [learning]
   \item \bibentry{santos-garcia2026yarp} [robot] [teleoperation]
@@ -191,30 +212,30 @@
   \item \label{cnt:conferences} \bibentry{jardon2009asibot} [robot] [assistive]
 \end{enumerate}
 
-\section*{Conference Videos (\ref*{cnt:videos})}
+\section{Conference Videos (\cnt{cnt:videos})}
 \begin{enumerate}
   \item \bibentry{victores2014on} [robot] [xgnitive: ris]
   \item \label{cnt:videos} \bibentry{morante2014sensorless} [robot] [modelling]
 \end{enumerate}
 
-\section*{Late Breaking Results Poster (\ref*{cnt:posters})}
+\section{Late Breaking Results Poster (\cnt{cnt:posters})}
 \begin{enumerate}
   \item \label{cnt:posters} \bibentry{garcia-haro2019whole-body} [robot] [humanoid]
 \end{enumerate}
 
-\section*{PhD Thesis (Author)}
+\section{PhD Thesis (Author)}
 \begin{enumerate}
   \item \bibentry{victores2014thesis}
 \end{enumerate}
 
-\section*{PhD Thesis (Advisor)}
+\section{PhD Thesis (Advisor)}
 \begin{enumerate}
   \item \bibentry{fernandezfernandez2021thesis}
   \item \bibentry{estevez2020thesis}
   \item \bibentry{morante2016thesis}
 \end{enumerate}
 
-\section*{Research Stays (2)}
+\section{Research Stays (2)}
 \begin{tabular}{l p{14cm}}
 Oct. 2018 --&{\bf The University of Manchester}. Cognitive Robotics Lab.\\
 Jan. 2019&Estancia de 3 meses destinado a la investigación del uso de Deep Learning para el estudio de conceptos abstractos con el robot iCub (Manchester, UK).\\
@@ -223,20 +244,20 @@ Sept. 2011 --&{\bf Istituto Italiano di Tecnologia}. Department of Robotics, Bra
 Dic. 2011&Estancia de 3 meses destinado a la investigación del uso de Support Vector Machines y Gaussianas mixtas para el control en fuerza del robot iCub (Génova, Italia).
 \end{tabular}
 
-\section*{Workshop Organizer (\ref*{cnt:workshops})}
+\section{Workshop Organizer (\cnt{cnt:workshops})}
 \begin{enumerate}
 \item Juan G. Victores, Lorenzo Natale, Eiichi Yoshida. Towards Humanoid Robots OS. HUMANOIDS. Cancun, Mexico. Nov 15. 2016. \url{https://roboticslab-uc3m.github.io/workshop-humanoids2016/}
 \item \label{cnt:workshops} Angelos Amditis, Konstantinos Loupos, Juan G. Victores. Autonomous Robotic Systems for Inspection and Structural Assessment of Civil Underground Infrastructures. European Robotics Forum (ERF). Ljubljana, Slovenia. Mar 22. 2016. \url{https://www.eu-robotics.net/robotics\_forum/upload/digest\_1-96\_without\_emails\_250ppi1.pdf}
 \end{enumerate}
 
-\section*{Talks (\ref*{cnt:talks})}
+\section{Talks (\cnt{cnt:talks})}
 \begin{enumerate}
 \item Juan G. Victores, Bartek Łukawski, Jennifer J. Gago. Proyecto TEO. TTD 2019 DEMOS DE TECNOLOGÍA ACCESIBLE. \url{https://youtu.be/JJ9QhE2rzbY?t=2403}
 \item Juan G. Victores. XGNITIVE: Avances hacia la generalización avanzada de acciones y sistemas de imaginación en robótica. Technology Festival (Techfest). Universidad Rey Juan Carlos (URJC). 2017. \url{https://www.eventbrite.es/e/registro-technology-festival-urjc-2017-28838850779?aff=es2#}
 \item \label{cnt:talks} Angelos Amditis, Juan G. Victores, Fedi Francesco. Welcome and Introduction. Autonomous Robotic Systems for Inspection and Structural Assessment of Civil Underground Infrastructures. European Robotics Forum (ERF). Ljubljana, Slovenia. Mar 22. 2016. \url{https://www.eu-robotics.net/robotics\_forum/upload/digest\_1-96\_without\_emails\_250ppi1.pdf}
 \end{enumerate}
 
-\section*{Opinion Articles (\ref*{cnt:opinion})}
+\section{Opinion Articles (\cnt{cnt:opinion})}
 \begin{enumerate}
 \item \label{cnt:opinion} Juan G. Victores. Robótica colaborativa: de robots enjaulados a encuentros en la tercera fase. \textit{La columna de CEA}, Automática e Instrumentación, No. 572, pp. 22--23. Dec 1, 2026. \url{https://www.automaticaeinstrumentacion.com/texto-diario/mostrar/6115920/robotica-colaborativa-robots-enjaulados-encuentros-tercera-fase}
 \end{enumerate}
