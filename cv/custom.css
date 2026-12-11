@@ -1,0 +1,8 @@
+/* cv/custom.css */
+body { max-width: none; margin: 1.5em 2.5em; }
+ol.enumerate1 { padding-left: 2.5em; margin-left: 0; }
+ol.enumerate1 li.enumerate { margin-left: 0; }
+.tableofcontents .sectionToc { font-weight: bold; display: inline-block; margin-top: 0.4em; }
+.tableofcontents .subsectionToc { margin-left: 2em; }
+div.tabular { text-align: left; }
+table.tabular { margin-left: 1.5em; margin-right: auto; }
