@@ -33,13 +33,14 @@
 % safe dynamic counters inside \section (plain text in body/ToC/HTML, clean in PDF bookmarks)
 \newcommand{\cnt}[1]{\texorpdfstring{\protect\ref*{#1}}{\protect\getrefnumber{#1}}}
 
-% geometry
+% geometry & tables
 \usepackage{geometry}
 \geometry{
   body={6.5in, 8.5in},
   left=1.0in,
   top=1.2in
 }
+\usepackage{tabularx}
 
 % Don't indent paragraphs.
 \setlength\parindent{0em}
@@ -236,13 +237,12 @@
 \end{enumerate}
 
 \section{Research Stays (2)}
-\begin{tabular}{l p{13cm}}
-Oct. 2018 --&\textbf{The University of Manchester}. Cognitive Robotics Lab.\\
-Jan. 2019&3-month research stay investigating the use of Deep Learning for studying abstract concepts with the iCub robot (Manchester, UK).\\
-\rule{0pt}{4ex}
-Sept. 2011 --&\textbf{Istituto Italiano di Tecnologia}. Department of Robotics, Brain and Cognitive Sciences.\\
-Dec. 2011&3-month research stay investigating the use of Support Vector Machines and Gaussian Mixture Models for force control of the iCub robot (Genoa, Italy).
-\end{tabular}
+\begin{tabularx}{\textwidth}{@{}l X@{}}
+Oct. 2018 -- & \textbf{The University of Manchester}. Cognitive Robotics Lab.\\
+Jan. 2019 & 3-month research stay investigating the use of Deep Learning for studying abstract concepts with the iCub robot (Manchester, UK).\\[1.5ex]
+Sept. 2011 -- & \textbf{Istituto Italiano di Tecnologia}. Department of Robotics, Brain and Cognitive Sciences.\\
+Dec. 2011 & 3-month research stay investigating the use of Support Vector Machines and Gaussian Mixture Models for force control of the iCub robot (Genoa, Italy).
+\end{tabularx}
 
 \section{Service \& Outreach}
 
