@@ -9,13 +9,11 @@
 \makeatletter
 \renewcommand{\@cftmaketoctitle}{}                    % omit title & vertical gap in PDF
 \makeatother
-\renewcommand{\cftsecfont}{\normalfont}               % regular weight instead of bold
-\renewcommand{\cftsecpagefont}{\normalfont}
+\renewcommand{\cftsecfont}{\bfseries}                 % distinguish top-level sections from subsections
+\renewcommand{\cftsecpagefont}{\bfseries}
 \renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}} % dotted leaders for sections
-\renewcommand{\cftsecaftersnum}{.}                    % "1." instead of "1"
-\setlength{\cftsecnumwidth}{2em}                      % room for two-digit numbers ("12.")
-\setlength{\cftbeforesecskip}{3pt}                    % compact spacing for a CV
-% Uncomment the next line for unnumbered headings & ToC entries:
+\setlength{\cftbeforesecskip}{6pt}                    % breathing room between top-level blocks
+\setlength{\cftbeforesubsecskip}{1pt}                 % tight grouping inside sections
 \setcounter{secnumdepth}{0}
 
 % hyperref
@@ -219,49 +217,51 @@
   \item \label{cnt:videos} \bibentry{morante2014sensorless} [robot] [modelling]
 \end{enumerate}
 
-\subsection{Opinion Articles (\cnt{cnt:opinion})}
-\begin{enumerate}
-\item \label{cnt:opinion} Juan G. Victores. Robótica colaborativa: de robots enjaulados a encuentros en la tercera fase. \textit{La columna de CEA}, Automática e Instrumentación, No. 572, pp. 22--23. Dec 1, 2026. \url{https://www.automaticaeinstrumentacion.com/texto-diario/mostrar/6115920/robotica-colaborativa-robots-enjaulados-encuentros-tercera-fase}
-\end{enumerate}
-
 \subsection{PhD Thesis (Author)}
 \begin{enumerate}
   \item \bibentry{victores2014thesis}
 \end{enumerate}
 
-\subsection{PhD Thesis (Advisor) (\cnt{cnt:advisor})}
+\section{Patents (\cnt{cnt:patents})}
+\begin{enumerate}
+  \item \bibentry{jardon2014sistema} [robot] [construction]
+  \item \label{cnt:patents} \bibentry{victores2011tool} [robot] [construction]
+\end{enumerate}
+
+\section{PhD Theses Supervised (\cnt{cnt:advisor})}
 \begin{enumerate}
   \item \bibentry{fernandezfernandez2021thesis}
   \item \bibentry{estevez2020thesis}
   \item \label{cnt:advisor} \bibentry{morante2016thesis}
 \end{enumerate}
 
-\subsection{Patents (\cnt{cnt:patents})}
-\begin{enumerate}
-  \item \bibentry{jardon2014sistema} [robot] [construction]
-  \item \label{cnt:patents} \bibentry{victores2011tool} [robot] [construction]
-\end{enumerate}
+\section{Research Stays (2)}
+\begin{tabular}{l p{13cm}}
+Oct. 2018 --&\textbf{The University of Manchester}. Cognitive Robotics Lab.\\
+Jan. 2019&3-month research stay investigating the use of Deep Learning for studying abstract concepts with the iCub robot (Manchester, UK).\\
+\rule{0pt}{4ex}
+Sept. 2011 --&\textbf{Istituto Italiano di Tecnologia}. Department of Robotics, Brain and Cognitive Sciences.\\
+Dec. 2011&3-month research stay investigating the use of Support Vector Machines and Gaussian Mixture Models for force control of the iCub robot (Genoa, Italy).
+\end{tabular}
 
-\section{Workshop Organizer (\cnt{cnt:workshops})}
+\section{Service \& Outreach}
+
+\subsection{Workshop Organizer (\cnt{cnt:workshops})}
 \begin{enumerate}
 \item Juan G. Victores, Lorenzo Natale, Eiichi Yoshida. Towards Humanoid Robots OS. HUMANOIDS. Cancun, Mexico. Nov 15. 2016. \url{https://roboticslab-uc3m.github.io/workshop-humanoids2016/}
 \item \label{cnt:workshops} Angelos Amditis, Konstantinos Loupos, Juan G. Victores. Autonomous Robotic Systems for Inspection and Structural Assessment of Civil Underground Infrastructures. European Robotics Forum (ERF). Ljubljana, Slovenia. Mar 22. 2016. \url{https://www.eu-robotics.net/robotics\_forum/upload/digest\_1-96\_without\_emails\_250ppi1.pdf}
 \end{enumerate}
 
-\section{Research Stays (2)}
-\begin{tabular}{l p{14cm}}
-Oct. 2018 --&{\bf The University of Manchester}. Cognitive Robotics Lab.\\
-Jan. 2019&Estancia de 3 meses destinado a la investigación del uso de Deep Learning para el estudio de conceptos abstractos con el robot iCub (Manchester, UK).\\
-\rule{0pt}{4ex}
-Sept. 2011 --&{\bf Istituto Italiano di Tecnologia}. Department of Robotics, Brain and Cognitive Sciences.\\
-Dic. 2011&Estancia de 3 meses destinado a la investigación del uso de Support Vector Machines y Gaussianas mixtas para el control en fuerza del robot iCub (Génova, Italia).
-\end{tabular}
-
-\section{Talks (\cnt{cnt:talks})}
+\subsection{Talks (\cnt{cnt:talks})}
 \begin{enumerate}
 \item Juan G. Victores, Bartek Łukawski, Jennifer J. Gago. Proyecto TEO. TTD 2019 DEMOS DE TECNOLOGÍA ACCESIBLE. \url{https://youtu.be/JJ9QhE2rzbY?t=2403}
 \item Juan G. Victores. XGNITIVE: Avances hacia la generalización avanzada de acciones y sistemas de imaginación en robótica. Technology Festival (Techfest). Universidad Rey Juan Carlos (URJC). 2017. \url{https://www.eventbrite.es/e/registro-technology-festival-urjc-2017-28838850779?aff=es2#}
 \item \label{cnt:talks} Angelos Amditis, Juan G. Victores, Fedi Francesco. Welcome and Introduction. Autonomous Robotic Systems for Inspection and Structural Assessment of Civil Underground Infrastructures. European Robotics Forum (ERF). Ljubljana, Slovenia. Mar 22. 2016. \url{https://www.eu-robotics.net/robotics\_forum/upload/digest\_1-96\_without\_emails\_250ppi1.pdf}
+\end{enumerate}
+
+\subsection{Opinion Articles (\cnt{cnt:opinion})}
+\begin{enumerate}
+\item \label{cnt:opinion} Juan G. Victores. Robótica colaborativa: de robots enjaulados a encuentros en la tercera fase. \textit{La columna de CEA}, Automática e Instrumentación, No. 572, pp. 22--23. Dec 1, 2026. \url{https://www.automaticaeinstrumentacion.com/texto-diario/mostrar/6115920/robotica-colaborativa-robots-enjaulados-encuentros-tercera-fase}
 \end{enumerate}
 
 \end{document}
