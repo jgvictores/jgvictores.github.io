@@ -1,6 +1,9 @@
 # jekyll generated locally
 Gemfile.lock
 _site/
+.jekyll-cache/
+.sass-cache/
+.jekyll-metadata
 
 # pdflatex and make4ht auxiliary
 cv/JuanGVictoresCV.css
