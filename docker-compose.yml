@@ -16,6 +16,7 @@ services:
     user: "${UID:-1000}:${GID:-1000}"
     environment:
       HOME: /tmp
+      PAGES_REPO_NWO: jgvictores/jgvictores.github.io
     volumes:
       - .:/srv/jekyll
     ports:
