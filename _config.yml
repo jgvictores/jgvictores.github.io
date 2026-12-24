@@ -29,3 +29,10 @@ social:
 plugins:
   - jekyll-sitemap
   - jekyll-seo-tag
+
+exclude:
+  - Dockerfile
+  - Dockerfile.jekyll
+  - docker-compose.yml
+  - Gemfile
+  - Gemfile.lock

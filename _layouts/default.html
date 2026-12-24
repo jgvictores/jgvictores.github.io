@@ -33,6 +33,30 @@
       .column {
         width: 33%; } }
 
+    /* Inline SVG icons replacing list bullets */
+    ul.icon-list {
+      list-style: none;
+      padding-left: 0;
+      margin-left: 0;
+    }
+    ul.icon-list li {
+      list-style: none;
+      padding-left: 0;
+    }
+    .icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 1em;
+      vertical-align: -0.15em;
+      margin-right: 0.45em;
+      color: #000;
+    }
+    .icon svg {
+      width: 1em;
+      height: 1em;
+      fill: currentColor;
+    }
     </style>
 
 {% seo %}
@@ -43,10 +67,6 @@
     <!-- HEADER -->
     <div id="header_wrap" class="outer">
         <header class="inner">
-          {% if site.github.is_project_page %}
-            <a id="forkme_banner" href="{{ site.github.repository_url }}">View on GitHub</a>
-          {% endif %}
-
           <h1 id="project_title">{{ site.title | default: site.github.repository_name }}</h1>
           <!-- h2 id="project_tagline">{{ site.description | default: site.github.project_tagline }}</h2 -->
 
@@ -70,32 +90,32 @@
   <div class="column">
     <h4>Publications</h4>
     <p>
-      <ul>
-        <li><a href="https://scholar.google.com/citations?user=qawKnNkAAAAJ">Google Scholar</a></li>
-        <li><a href="https://linkedin.com/in/jgvictores">LinkedIn</a></li>
-        <li><a href="https://orcid.org/0000-0002-3080-3467">ORCID</a></li>
-        <li><a href="https://www.webofscience.com/wos/author/record/262396">WOS (ResearcherID)</a></li>
-        <li><a href="https://www.scopus.com/authid/detail.uri?authorId=36716896800">Scopus</a></li>
-        <li><a href="https://www.researchgate.net/profile/Juan_Victores">Research Gate</a></li>
+      <ul class="icon-list">
+        <li><a href="https://scholar.google.com/citations?user=qawKnNkAAAAJ"><span class="icon" aria-hidden="true">{% include icons/googlescholar.svg %}</span>Google Scholar</a></li>
+        <li><a href="https://linkedin.com/in/jgvictores"><span class="icon" aria-hidden="true">{% include icons/linkedin.svg %}</span>LinkedIn</a></li>
+        <li><a href="https://orcid.org/0000-0002-3080-3467"><span class="icon" aria-hidden="true">{% include icons/orcid.svg %}</span>ORCID</a></li>
+        <li><a href="https://www.webofscience.com/wos/author/record/262396"><span class="icon" aria-hidden="true">{% include icons/clarivate.svg %}</span>WOS (ResearcherID)</a></li>
+        <li><a href="https://www.scopus.com/authid/detail.uri?authorId=36716896800"><span class="icon" aria-hidden="true">{% include icons/scopus.svg %}</span>Scopus</a></li>
+        <li><a href="https://www.researchgate.net/profile/Juan_Victores"><span class="icon" aria-hidden="true">{% include icons/researchgate.svg %}</span>Research Gate</a></li>
       </ul>
     </p>
   </div>
   <div class="column"> <!--  style="background-color:#f2f2f2;" -->
     <h4>Open Source</h4>
     <p>
-      <ul>
-        <li><a href="https://github.com/jgvictores">GitHub</a></li>
-        <li><a href="https://sourceforge.net/u/jgvictores/profile">SourceForge</a></li>
+      <ul class="icon-list">
+        <li><a href="https://github.com/jgvictores"><span class="icon" aria-hidden="true">{% include icons/github.svg %}</span>GitHub</a></li>
+        <li><a href="https://sourceforge.net/u/jgvictores/profile"><span class="icon" aria-hidden="true">{% include icons/sourceforge.svg %}</span>SourceForge</a></li>
       </ul>
     </p>
   </div>
   <div class="column">
     <h4>Social Media</h4>
     <p>
-      <ul>
-        <li><a href="https://x.com/jgvictores">X</a></li>
-        <li><a href="https://www.youtube.com/@jgvictores">YouTube</a></li>
-        <li><a href="https://www.slideshare.net/JuanGVictores">SlideShare</a></li>
+      <ul class="icon-list">
+        <li><a href="https://x.com/jgvictores"><span class="icon" aria-hidden="true">{% include icons/x.svg %}</span>X</a></li>
+        <li><a href="https://www.youtube.com/@jgvictores"><span class="icon" aria-hidden="true">{% include icons/youtube.svg %}</span>YouTube</a></li>
+        <li><a href="https://www.slideshare.net/JuanGVictores"><span class="icon" aria-hidden="true">{% include icons/slideshare.svg %}</span>SlideShare</a></li>
       </ul>
     </p>
   </div>
@@ -108,9 +128,9 @@
   <div class="column">
     <h4>Family's Publications</h4>
     <p>
-      <ul>
-        <li><a href="https://www.ncbi.nlm.nih.gov/pubmed/?term=Gonzalez-Victores%20JA">Gonzalez-Victores, JA</a></li>
-        <li><a href="https://ieeexplore.ieee.org/author/37087784261">Gonzalez, A</a></li>
+      <ul class="icon-list">
+        <li><a href="https://www.ncbi.nlm.nih.gov/pubmed/?term=Gonzalez-Victores%20JA"><span class="icon" aria-hidden="true">{% include icons/pubmed.svg %}</span>Gonzalez-Victores, JA</a></li>
+        <li><a href="https://ieeexplore.ieee.org/author/37087784261"><span class="icon" aria-hidden="true">{% include icons/ieee.svg %}</span>Gonzalez, A</a></li>
       </ul>
     </p>
   </div>
@@ -128,8 +148,8 @@
   <div class="column"> <!--  style="background-color:#f2f2f2;" -->
     <h4>Music</h4>
     <p>
-      <ul>
-        <li><a href="https://smallhotelroom.com">Small Hotel Room</a></li>
+      <ul class="icon-list">
+        <li><a href="https://smallhotelroom.com"><span class="icon" aria-hidden="true">{% include icons/shr.svg %}</span>Small Hotel Room</a></li>
       </ul>
     </p>
   </div>
