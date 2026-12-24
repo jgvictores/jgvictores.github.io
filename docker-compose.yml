@@ -2,7 +2,6 @@ services:
   cv-builder:
     image: ghcr.io/jgvictores/cv-builder:latest
     build: .
-    user: "${UID:-1000}:${GID:-1000}"
     environment:
       HOME: /tmp
     volumes:
