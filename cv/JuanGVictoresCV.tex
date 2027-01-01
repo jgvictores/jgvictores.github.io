@@ -17,8 +17,11 @@
 \setcounter{secnumdepth}{0}
 
 % hyperref (load xurl first so long URLs wrap cleanly within margins)
-\usepackage{xurl}
-\usepackage{hyperref}
+\usepackage{xurl}          % allows URL breaks at any letter/digit
+\usepackage{hyperref}      % (if using biblatex, load xurl AFTER biblatex instead)
+
+\setlength{\emergencystretch}{3em}
+\Urlmuskip=0mu plus 1mu\relax
 \def\name{Juan G. Victores}
 \hypersetup{
   colorlinks = true,
