@@ -60,6 +60,89 @@
     </style>
 
 {% seo %}
+{% if page.url == "/" or page.url == "/index.html" %}
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfilePage",
+      "url": "https://jgvictores.com/",
+      "mainEntity": {
+        "@type": "Person",
+        "@id": "https://jgvictores.com/#person",
+        "name": "Juan G. Victores",
+        "alternateName": ["Juan Carlos González Victores", "J. G. Victores"],
+        "jobTitle": "Associate Professor",
+        "description": "Associate Professor at UC3M, Researcher in Robotics and AI at RoboticsLab (UC3M), Robotics Society Collaborator at ASROB (UC3M), and Coordinator of Grupo Temático de Robótica (GTRob) at Comité Español de Automática (CEA). PhD in Electrical Engineering, Electronics and Automation.",
+        "url": "https://jgvictores.com/",
+        "affiliation": [
+          {
+            "@type": "CollegeOrUniversity",
+            "name": "Universidad Carlos III de Madrid (UC3M)",
+            "url": "https://www.uc3m.es"
+          },
+          {
+            "@type": "ResearchOrganization",
+            "name": "RoboticsLab (UC3M)",
+            "url": "https://roboticslab.uc3m.es/"
+          }
+        ],
+        "memberOf": [
+          {
+            "@type": "Organization",
+            "name": "Comité Español de Automática (CEA) — Grupo Temático de Robótica (GTRob)",
+            "url": "https://www.ceautomatica.es/es/grupos/robotica"
+          },
+          {
+            "@type": "Organization",
+            "name": "ASROB (UC3M)",
+            "url": "https://asrob.uc3m.es"
+          }
+        ],
+        "hasCredential": {
+          "@type": "EducationalOccupationalCredential",
+          "credentialCategory": "degree",
+          "name": "PhD in Electrical Engineering, Electronics and Automation"
+        },
+        "knowsAbout": [
+          "Robotics",
+          "Artificial Intelligence",
+          "Assistive Robotics",
+          "Humanoid Robotics",
+          "Teleoperation",
+          "Construction Robotics",
+          "Cognitive Robotics"
+        ],
+        "subjectOf": [
+          {
+            "@type": "ProfilePage",
+            "name": "Juan G. Victores — Curriculum Vitae (HTML)",
+            "url": "https://jgvictores.com/cv/JuanGVictoresCV.html"
+          },
+          {
+            "@type": "DigitalDocument",
+            "name": "Juan G. Victores — Curriculum Vitae (PDF)",
+            "encodingFormat": "application/pdf",
+            "url": "https://jgvictores.com/cv/JuanGVictoresCV.pdf"
+          }
+        ],
+        "sameAs": [
+          "https://orcid.org/0000-0002-3080-3467",
+          "https://scholar.google.com/citations?user=qawKnNkAAAAJ",
+          "https://www.scopus.com/authid/detail.uri?authorId=36716896800",
+          "https://www.webofscience.com/wos/author/record/262396",
+          "https://www.researchgate.net/profile/Juan_Victores",
+          "https://linkedin.com/in/jgvictores",
+          "https://github.com/jgvictores",
+          "https://sourceforge.net/u/jgvictores/profile",
+          "https://x.com/jgvictores",
+          "https://www.youtube.com/@jgvictores",
+          "https://www.slideshare.net/JuanGVictores",
+          "https://roboticslab.uc3m.es/author/jcgvicto"
+        ]
+      }
+    }
+    </script>
+{% endif %}
   </head>
 
   <body>
