@@ -18,42 +18,57 @@ pdflatex JuanGVictoresCV.tex
 make4ht -u JuanGVictoresCV.tex
 
 # Inject SEO metadata, canonical/alternate links, and Schema.org JSON-LD into HTML <head>
-cat <<'EOF' > head_meta.tmp
+cat <<EOF > head_meta.tmp
 <link rel="canonical" href="https://jgvictores.com/cv/JuanGVictoresCV.html" />
 <link rel="alternate" type="application/pdf" href="https://jgvictores.com/cv/JuanGVictoresCV.pdf" title="Juan G. Victores — Curriculum Vitae (PDF)" />
-<meta name="description" content="Academic Curriculum Vitae of Juan G. Victores (Juan Carlos González Victores), Associate Professor in Robotics and AI at Universidad Carlos III de Madrid (UC3M), RoboticsLab researcher, and Coordinator of GTRob (CEA)." />
+<meta name="description" content="Academic Curriculum Vitae of Juan G. Victores (Juan Carlos González Victores), Associate Professor at UC3M, Researcher in Robotics and AI at RoboticsLab (UC3M), Robotics Society Collaborator at ASROB (UC3M), and Coordinator of GTRob (CEA)." />
 <meta name="author" content="Juan G. Victores" />
 <meta property="og:type" content="profile" />
 <meta property="og:title" content="Juan G. Victores — Curriculum Vitae" />
-<meta property="og:description" content="Publications, patents, PhD supervision, editorial roles, peer review, and academic service of Juan G. Victores (UC3M, RoboticsLab, GTRob/CEA)." />
+<meta property="og:description" content="Publications, patents, PhD supervision, editorial roles, peer review, and academic service of Juan G. Victores (UC3M, RoboticsLab, ASROB, GTRob/CEA)." />
 <meta property="og:url" content="https://jgvictores.com/cv/JuanGVictoresCV.html" />
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "ProfilePage",
   "url": "https://jgvictores.com/cv/JuanGVictoresCV.html",
+  "dateModified": "$(date -u +%Y-%m-%d)",
   "mainEntity": {
     "@type": "Person",
+    "@id": "https://jgvictores.com/#person",
     "name": "Juan G. Victores",
     "alternateName": ["Juan Carlos González Victores", "J. G. Victores"],
     "jobTitle": "Associate Professor",
-    "url": "https://jgvictores.com",
+    "description": "Associate Professor at UC3M, Researcher in Robotics and AI at RoboticsLab (UC3M), Robotics Society Collaborator at ASROB (UC3M), and Coordinator of Grupo Temático de Robótica (GTRob) at Comité Español de Automática (CEA). PhD in Electrical Engineering, Electronics and Automation.",
+    "url": "https://jgvictores.com/",
     "affiliation": [
       {
-        "@type": "Organization",
+        "@type": "CollegeOrUniversity",
         "name": "Universidad Carlos III de Madrid (UC3M)",
         "url": "https://www.uc3m.es"
       },
       {
         "@type": "ResearchOrganization",
         "name": "RoboticsLab (UC3M)",
-        "url": "https://roboticslab.uc3m.es/author/jcgvicto"
+        "url": "https://roboticslab.uc3m.es/"
       }
     ],
-    "memberOf": {
-      "@type": "Organization",
-      "name": "Comité Español de Automática (CEA) — Grupo Temático de Robótica (GTRob)",
-      "url": "https://www.ceautomatica.es/es/grupos/robotica"
+    "memberOf": [
+      {
+        "@type": "Organization",
+        "name": "Comité Español de Automática (CEA) — Grupo Temático de Robótica (GTRob)",
+        "url": "https://www.ceautomatica.es/es/grupos/robotica"
+      },
+      {
+        "@type": "Organization",
+        "name": "ASROB (UC3M)",
+        "url": "https://asrob.uc3m.es"
+      }
+    ],
+    "hasCredential": {
+      "@type": "EducationalOccupationalCredential",
+      "credentialCategory": "degree",
+      "name": "PhD in Electrical Engineering, Electronics and Automation"
     },
     "knowsAbout": [
       "Robotics",
